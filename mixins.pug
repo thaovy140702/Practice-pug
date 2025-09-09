@@ -1,0 +1,8 @@
+mixin card(title, desc, src)
+    article.card
+        h3.card--title= title
+        if desc   
+            p.card--des= desc
+        else
+            p.card--des No description
+        img(src= src)

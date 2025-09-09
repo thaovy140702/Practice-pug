@@ -1,0 +1,8 @@
+extends layout.pug
+include mixins
+
+block content
+    .grid
+        +card("Item 1", "", "images/image.jpg")
+        +card("Item 2", "This is a description", "images/image.jpg")
+        +card("Item 3", "This is a description", "images/image.jpg")
